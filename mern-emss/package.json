@@ -1,0 +1,38 @@
+{
+  "name": "mern-emss",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest",
+    "test:e2e": "npx playwright test",
+    "server:dev": "npm run dev --prefix server",
+    "client:dev": "npm run dev --prefix client",
+    "validate": "node scripts/autonomous-validation.mjs",
+    "validate:auto": "node scripts/autonomous-validation.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "@jest/globals": "^30.4.1",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.3",
+    "@typescript-eslint/eslint-plugin": "^8.61.1",
+    "@typescript-eslint/parser": "^8.61.1",
+    "babel-jest": "^30.4.1",
+    "eslint": "^10.5.0",
+    "jest": "^30.4.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "axios": "^1.18.0"
+  }
+}

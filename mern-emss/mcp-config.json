@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jira-mcp-server": {
+      "command": "node",
+      "args": ["./scripts/jira-mcp-server.mjs"],
+      "env": {
+        "JIRA_EMAIL": "areeb30987@gmail.com",
+        "JIRA_DOMAIN": "areeb-khan.atlassian.net"
+      }
+    }
+  }
+}

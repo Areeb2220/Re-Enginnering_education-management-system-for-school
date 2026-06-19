@@ -1,0 +1,14 @@
+{
+  "testMatch": [
+    "<rootDir>/tests/**/*.test.js"
+  ],
+  "testPathIgnorePatterns": [
+    "/node_modules/",
+    "/client/",
+    "/server/",
+    "/playwright/"
+  ],
+  "moduleNameMapper": {
+    "^axios$": "<rootDir>/node_modules/axios"
+  }
+}
