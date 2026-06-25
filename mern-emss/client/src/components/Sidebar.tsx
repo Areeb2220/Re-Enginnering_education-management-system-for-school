@@ -1,5 +1,5 @@
 import React from 'react';
-import { NavLink } from 'react-router-dom';
+import { NavLink, Link } from 'react-router-dom';
 import { LayoutDashboard, Users, BookOpen, GraduationCap, Settings } from 'lucide-react';
 
 export default function Sidebar() {
@@ -12,12 +12,12 @@ export default function Sidebar() {
 
   return (
     <div className="w-64 bg-slate-900 text-white flex flex-col h-full shadow-2xl">
-      <div className="p-6 flex items-center space-x-3 mb-6">
+      <Link to="/" className="p-6 flex items-center space-x-3 mb-6 hover:opacity-90 transition-opacity">
         <div className="bg-indigo-500 p-2 rounded-lg">
           <BookOpen className="w-6 h-6 text-white" />
         </div>
         <h1 className="text-xl font-bold tracking-wider text-slate-100">EduManage</h1>
-      </div>
+      </Link>
       
       <nav className="flex-1 px-4 space-y-2">
         {links.map((link) => {
