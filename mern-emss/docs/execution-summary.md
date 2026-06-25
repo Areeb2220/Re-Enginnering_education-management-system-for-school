@@ -1,7 +1,7 @@
 # Autonomous Validation Execution Summary
 
-- **Overall Status**: SUCCESS
-- **Execution Time**: 6/19/2026, 3:36:55 PM
+- **Overall Status**: FAILED
+- **Execution Time**: 6/24/2026, 5:06:46 PM
 - **Environment**: Local Development
 
 ## Service Health Status
@@ -19,7 +19,7 @@
 | Type Checking | ✅ PASSED | All checks passed. |
 | Build Validation | ✅ PASSED | All checks passed. |
 | Unit Tests | ✅ PASSED | All checks passed. |
-| Playwright Tests | ✅ PASSED | All checks passed. |
+| Playwright Tests | ❌ FAILED | Errors detected. Check logs below. |
 
 ## Detailed Logs
 
@@ -46,13 +46,13 @@ E2E typecheck:
 
 vite v5.4.21 building for production...
 transforming...
-✓ 1456 modules transformed.
+✓ 1457 modules transformed.
 rendering chunks...
 computing gzip size...
 dist/index.html                   0.48 kB │ gzip:  0.31 kB
-dist/assets/index-CnD7PIFT.css   24.77 kB │ gzip:  4.94 kB
-dist/assets/index-uJgI1R-j.js   283.35 kB │ gzip: 82.61 kB
-✓ built in 901ms
+dist/assets/index-DFHR5-XQ.css   32.52 kB │ gzip:  6.19 kB
+dist/assets/index-CCMtMSLX.js   290.59 kB │ gzip: 84.32 kB
+✓ built in 956ms
 ```
 
 ### Unit Tests Output
@@ -62,7 +62,7 @@ dist/assets/index-uJgI1R-j.js   283.35 kB │ gzip: 82.61 kB
 > jest
 
   console.log
-    ◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+    ◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
 
       at _log (server/node_modules/dotenv/lib/main.js:131:11)
 
@@ -94,64 +94,117 @@ BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connected.
 BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
 BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
 BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
-BROWSER CONSOLE [debug]: [vite] connected.
-BROWSER CONSOLE [debug]: [vite] connected.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
-BROWSER CONSOLE [debug]: [vite] connected.
 BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
 BROWSER CONSOLE [debug]: [vite] connecting...
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
-BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
 BROWSER CONSOLE [debug]: [vite] connected.
 BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
-BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connected.
-BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
 BROWSER CONSOLE [debug]: [vite] connected.
-  ✓   3 [chromium] › playwright/e2e.spec.ts:21:3 › School Management System - E2E POM Suite › Dashboard loads with accurate branding and statistics links (1.6s)
+  ✘   2 [chromium] › playwright/e2e.spec.ts:21:3 › School Management System - E2E POM Suite › Dashboard loads with accurate branding and statistics links (5.6s)
+  ✘   1 [chromium] › playwright/student-e2e.spec.ts:5:3 › School Management System E2E › should load the dashboard and display student directory (5.8s)
+  ✘   5 [chromium] › playwright/e2e.spec.ts:27:3 › School Management System - E2E POM Suite › Student CRUD Happy Path & Form Validations (5.8s)
+  ✘   3 [chromium] › playwright/e2e.spec.ts:99:3 › School Management System - E2E POM Suite › Teacher CRUD Happy Path & Cancel Validation (5.8s)
 BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connected.
 BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
-  ✓   1 [chromium] › playwright/student-e2e.spec.ts:5:3 › School Management System E2E › should load the dashboard and display student directory (2.0s)
-  ✓   2 [chromium] › playwright/e2e.spec.ts:99:3 › School Management System - E2E POM Suite › Teacher CRUD Happy Path & Cancel Validation (2.3s)
-  ✓   5 [chromium] › playwright/e2e.spec.ts:159:3 › School Management System - E2E POM Suite › Results Calculation Happy Path (2.6s)
-  ✓   4 [chromium] › playwright/e2e.spec.ts:27:3 › School Management System - E2E POM Suite › Student CRUD Happy Path & Form Validations (2.9s)
 BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connected.
-BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+  ✘   6 [chromium] › playwright/e2e.spec.ts:21:3 › School Management System - E2E POM Suite › Dashboard loads with accurate branding and statistics links (retry #1) (5.4s)
+  ✘   7 [chromium] › playwright/student-e2e.spec.ts:5:3 › School Management System E2E › should load the dashboard and display student directory (retry #1) (5.6s)
+  ✘   8 [chromium] › playwright/e2e.spec.ts:27:3 › School Management System - E2E POM Suite › Student CRUD Happy Path & Form Validations (retry #1) (5.7s)
+  ✘   9 [chromium] › playwright/e2e.spec.ts:99:3 › School Management System - E2E POM Suite › Teacher CRUD Happy Path & Cancel Validation (retry #1) (5.7s)
 BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connected.
 BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
-BROWSER CONSOLE [error]: Error fetching dashboard data: Error
-BROWSER CONSOLE [error]: Error fetching dashboard data: Error
-  ✓   6 [firefox] › playwright/e2e.spec.ts:21:3 › School Management System - E2E POM Suite › Dashboard loads with accurate branding and statistics links (1.4s)
 BROWSER CONSOLE [debug]: [vite] connecting...
 BROWSER CONSOLE [debug]: [vite] connected.
 BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
-BROWSER CONSOLE [warning]: ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the 
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+  ✘  10 [firefox] › playwright/e2e.spec.ts:21:3 › School Management System - E2E POM Suite › Dashboard loads with accurate branding and statistics links (6.3s)
+  ✘  12 [firefox] › playwright/e2e.spec.ts:99:3 › School Management System - E2E POM Suite › Teacher CRUD Happy Path & Cancel Validation (6.7s)
+  ✘  11 [firefox] › playwright/e2e.spec.ts:27:3 › School Management System - E2E POM Suite › Student CRUD Happy Path & Form Validations (6.3s)
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+  ✘  14 [firefox] › playwright/e2e.spec.ts:21:3 › School Management System - E2E POM Suite › Dashboard loads with accurate branding and statistics links (retry #1) (6.2s)
+  ✘  15 [firefox] › playwright/e2e.spec.ts:99:3 › School Management System - E2E POM Suite › Teacher CRUD Happy Path & Cancel Validation (retry #1) (6.3s)
+  ✘  16 [firefox] › playwright/e2e.spec.ts:27:3 › School Management System - E2E POM Suite › Student CRUD Happy Path & Form Validations (retry #1) (6.4s)
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connected.
+  ✘   4 [chromium] › playwright/e2e.spec.ts:159:3 › School Management System - E2E POM Suite › Results Calculation Happy Path (30.2s)
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [info]: %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+  ✘  17 [firefox] › playwright/student-e2e.spec.ts:5:3 › School Management System E2E › should load the dashboard and display student directory (6.0s)
+  ✘  18 [webkit] › playwright/e2e.spec.ts:21:3 › School Management System - E2E POM Suite › Dashboard loads with accurate branding and statistics links (6.5s)
+  ✘  19 [webkit] › playwright/e2e.spec.ts:27:3 › School Management System - E2E POM Suite › Student CRUD Happy Path & Form Validations (6.6s)
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+  ✘  21 [firefox] › playwright/student-e2e.spec.ts:5:3 › School Management System E2E › should load the dashboard and display student directory (retry #1) (6.0s)
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+BROWSER CONSOLE [debug]: [vite] connecting...
+BROWSER CONSOLE [debug]: [vite] connected.
+  ✘  22 [webkit] › playwright/e2e.spec.ts:21:3 › School Management System - E2E POM Suite › Dashboard loads with accurate branding and statistics links (retry #1) (6.1s)
+  ✘  23 [webkit] › playwright/e2e.spec.ts:27:3 › School Management System - E2E POM Suite › Student CRUD Happy Path & Form Validations (retry #1) (6.2s)
+BROWSER CONSOLE [debug]
 ```
 

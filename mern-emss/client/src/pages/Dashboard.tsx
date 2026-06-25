@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import { GraduationCap, Users, ClipboardList, AlertCircle, ChevronRight, TrendingUp, Calendar, User, Activity, Megaphone } from 'lucide-react';
+import { GraduationCap, Users, ClipboardList, AlertCircle, ChevronRight, TrendingUp, Calendar, User, Activity, Megaphone, LogOut } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export default function Dashboard() {
@@ -33,7 +33,7 @@ export default function Dashboard() {
   // Grade Distribution
   const gradeCount: { [key: string]: number } = {};
   students.forEach(s => {
-    const grade = s.className || 'Undefined';
+    const grade = s.grade || 'Undefined';
     gradeCount[grade] = (gradeCount[grade] || 0) + 1;
   });
 
@@ -70,9 +70,23 @@ export default function Dashboard() {
           <h1 className="text-[32px] font-extrabold text-[#0f172a] tracking-tight leading-tight mb-1">Welcome back, admin</h1>
           <p className="text-[14px] text-slate-500">Real-time overview of school operations · Legacy System</p>
         </div>
-        <button className="bg-[#202c45] text-white px-5 py-2.5 rounded-xl text-[14px] font-medium hover:bg-[#1a2339] transition-colors shadow-md flex items-center gap-2">
-          <span className="text-lg leading-none">+</span> Quick Action
-        </button>
+        <div className="flex gap-3">
+          <button className="bg-[#202c45] text-white px-5 py-2.5 rounded-xl text-[14px] font-medium hover:bg-[#1a2339] transition-colors shadow-md flex items-center gap-2">
+            <span className="text-lg leading-none">+</span> Quick Action
+          </button>
+          <button 
+            onClick={() => {
+              if (window.confirm('Are you sure you want to log out?')) {
+                localStorage.removeItem('isLoggedIn');
+                window.location.reload();
+              }
+            }}
+            className="bg-red-50 text-red-600 hover:bg-red-100 border border-red-200 px-5 py-2.5 rounded-xl text-[14px] font-medium transition-colors shadow-sm flex items-center gap-2"
+          >
+            <LogOut className="w-4 h-4" />
+            <span>Logout</span>
+          </button>
+        </div>
       </header>
 
       {/* Top 4 Metric Cards */}
@@ -251,7 +265,7 @@ export default function Dashboard() {
                       {student.firstName} {student.lastName}
                     </td>
                     <td className="py-4 px-6 text-[14px] text-slate-600">
-                      {student.className || 'Undefined'}
+                      {student.grade || 'Undefined'}
                     </td>
                     <td className="py-4 px-6">
                       <span className="bg-[#dcfce7] text-[#15803d] px-2.5 py-1 rounded-full text-[12px] font-bold tracking-wide">

@@ -67,11 +67,11 @@ export default function Results() {
     let gpa = 'F';
     let passed = false;
 
-    if (avg >= 80) { gpa = 'A+'; passed = true; }
-    else if (avg >= 70) { gpa = 'A'; passed = true; }
-    else if (avg >= 60) { gpa = 'B'; passed = true; }
-    else if (avg >= 50) { gpa = 'C'; passed = true; }
-    else if (avg >= 33) { gpa = 'D'; passed = true; }
+    if (avg >= 85) { gpa = 'A+'; passed = true; }
+    else if (avg >= 75) { gpa = 'B+'; passed = true; }
+    else if (avg >= 60) { gpa = 'C+'; passed = true; }
+    else if (avg >= 33) { gpa = 'F+'; passed = false; }
+    else { gpa = 'F'; passed = false; }
 
     try {
       const payload = { ...formData, total, gpa, passed };
@@ -115,7 +115,7 @@ export default function Results() {
               <tr className="bg-slate-50 border-b border-slate-200">
                 <th className="py-4 px-6 font-semibold text-slate-600 text-sm uppercase tracking-wider">Student</th>
                 <th className="py-4 px-6 font-semibold text-slate-600 text-sm uppercase tracking-wider">Term</th>
-                <th className="py-4 px-6 font-semibold text-slate-600 text-sm uppercase tracking-wider text-center">Total Score</th>
+                <th className="py-4 px-6 font-semibold text-slate-600 text-sm uppercase tracking-wider text-center">Percentage</th>
                 <th className="py-4 px-6 font-semibold text-slate-600 text-sm uppercase tracking-wider text-center">GPA</th>
                 <th className="py-4 px-6 font-semibold text-slate-600 text-sm uppercase tracking-wider text-center">Status</th>
                 <th className="py-4 px-6 font-semibold text-slate-600 text-sm uppercase tracking-wider text-right">Actions</th>
@@ -130,7 +130,7 @@ export default function Results() {
                 <tr key={res._id} className="hover:bg-purple-50/30 transition-colors">
                   <td className="py-4 px-6 text-sm font-medium text-slate-900">{res.studentId?.firstName} {res.studentId?.lastName}</td>
                   <td className="py-4 px-6 text-sm text-slate-600">{res.term}</td>
-                  <td className="py-4 px-6 text-sm text-slate-600 text-center font-mono">{res.total}</td>
+                  <td className="py-4 px-6 text-sm text-slate-600 text-center font-mono">{Math.round(res.total / 3)}%</td>
                   <td className="py-4 px-6 text-sm font-bold text-slate-800 text-center">{res.gpa}</td>
                   <td className="py-4 px-6 text-sm text-center">
                     <span className={`px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide ${res.passed ? 'bg-emerald-100 text-emerald-700' : 'bg-red-100 text-red-700'}`}>

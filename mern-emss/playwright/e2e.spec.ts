@@ -162,7 +162,7 @@ test.describe('School Management System - E2E POM Suite', () => {
 
     // 1. Create a dummy student first to map results to
     const studentId = getUniqueId();
-    const studentName = `GPAStudent_${studentId}`;
+    const studentName = `Ali_${studentId}`;
     await studentsPage.navigate('/students');
     await studentsPage.clickAddStudent();
     await studentsPage.fillStudentDetails({

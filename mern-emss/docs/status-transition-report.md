@@ -1,10 +1,15 @@
 # Jira Status Transition Report
 
-- **Overall Status**: SUCCESS
-- **Time**: 6/19/2026, 3:36:55 PM
+- **Overall Status**: FAILED (Jira Blocked)
+- **Time**: 6/24/2026, 5:06:46 PM
 
-### Successful Status Transitions
+### Unresolved Failures
+
+| Scenario Name | Linked Story | Generated Bug | Screenshot Attached | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| Dashboard loads with accurate branding and statistics links | **MDP-108** | **`MDP-114`** | Yes | `Blocked` |
+
+### Status Transitions
 
 | Ticket ID | Description / Feature | Previous Status | New Status | Details |
 | :--- | :--- | :--- | :--- | :--- |
-| **MDP-97** | Dashboard Metric Integration | `Blocked` | `Done` | Successfully validated. |

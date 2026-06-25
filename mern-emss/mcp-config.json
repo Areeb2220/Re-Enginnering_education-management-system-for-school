@@ -2,10 +2,13 @@
   "mcpServers": {
     "jira-mcp-server": {
       "command": "node",
-      "args": ["./scripts/jira-mcp-server.mjs"],
+      "args": [
+        "/Users/macm4/Desktop/education-management-system-for-school/mern-emss/scripts/jira-mcp-server.mjs"
+      ],
       "env": {
         "JIRA_EMAIL": "areeb30987@gmail.com",
-        "JIRA_DOMAIN": "areeb-khan.atlassian.net"
+        "JIRA_DOMAIN": "areeb-khan.atlassian.net",
+        "JIRA_API_TOKEN": "YOUR_JIRA_API_TOKEN"
       }
     }
   }

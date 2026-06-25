@@ -1,12 +1,7 @@
-# Jira Requirements & Issue Mapping
+# Jira Requirements & Mapping
 
-![Jira Mapping](/Users/macm4/.gemini/antigravity-ide/brain/6885824c-4e7c-4942-a6b5-377efaa71953/jira_mapping_1781911551032.png)
-
-## Traceability Matrix
-This document establishes the traceability matrix correlating system features, test cases, and their generated Jira tickets.
-The mapping is updated autonomously by our integration scripts as Epics, Stories, and Bugs are synced with Atlassian Jira.
-
-### Current Mapping State
+This document tracks the correlation between the system features and their generated Jira tickets.
+The mapping is updated autonomously by the integration scripts as Epics, Stories, and Bugs are pushed.
 
 | Feature / Scenario | Jira Type | Jira ID | Status | Linked Bug |
 | :--- | :--- | :--- | :--- | :--- |
@@ -29,5 +24,3 @@ The mapping is updated autonomously by our integration scripts as Epics, Stories
 | [Test Case] TC-STUD-04 | Test Case | `MDP-112` | Done | - |
 | [Test Case] TC-STUD-05 | Test Case | `MDP-113` | Done | - |
 | [AUTO][PLAYWRIGHT] Failed Scenario - Dashboard loads with accurate branding and statistics links | Bug | `MDP-114` | To Do | - |
-
-> **Note**: This file is actively managed by `scripts/jira-integration.ts`. Manual edits to the table IDs may cause sync conflicts.

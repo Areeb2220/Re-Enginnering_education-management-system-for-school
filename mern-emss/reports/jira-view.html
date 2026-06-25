@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jira Requirements, Stories & Test Cases</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0b0f19;
+      --card-bg: #111827;
+      --text-color: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --primary: #3b82f6;
+      --primary-glow: rgba(59, 130, 246, 0.15);
+      --accent: #10b981;
+      --border-color: #1f2937;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      margin: 0;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #60a5fa, #34d399);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    p.subtitle {
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 10px;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      color: #60a5fa;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 40px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+
+    th, td {
+      padding: 14px 20px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #1f2937;
+      color: #60a5fa;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+    }
+
+    tr {
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    tr:last-child {
+      border-bottom: none;
+    }
+
+    td {
+      font-size: 0.95rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .badge-epic { background-color: rgba(139, 92, 246, 0.2); color: #a78bfa; }
+    .badge-story { background-color: rgba(59, 130, 246, 0.2); color: #60a5fa; }
+    .badge-test { background-color: rgba(16, 185, 129, 0.2); color: #34d399; }
+    .badge-bug { background-color: rgba(239, 68, 68, 0.2); color: #f87171; }
+
+    .status-done { color: #34d399; font-weight: 500; }
+    .status-todo { color: #fbbf24; font-weight: 500; }
+
+    /* Test Case Details Grid */
+    .tc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .tc-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .tc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+    }
+
+    .tc-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #38bdf8;
+    }
+
+    .tc-meta {
+      display: flex;
+      gap: 10px;
+    }
+
+    .tc-body {
+      font-size: 0.95rem;
+    }
+
+    .tc-field {
+      margin-bottom: 10px;
+    }
+
+    .field-label {
+      font-weight: 600;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+    }
+
+    .field-value {
+      margin-top: 4px;
+      white-space: pre-line;
+      background-color: #0d131f;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid #1e293b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Jira Requirements, Stories &amp; Test Cases</h1>
+      <p class="subtitle">Detailed QA Test Cases mapped to active Jira Stories</p>
+    </header>
+
+    <div class="section-title">Jira Mapping Overview</div>
+    <table>
+      <thead>
+        <tr>
+          <th>Feature / Scenario</th>
+          <th>Jira Type</th>
+          <th>Jira ID</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Legacy System Modernization</strong></td>
+          <td><span class="badge badge-epic">Epic</span></td>
+          <td><code>MDP-96</code></td>
+          <td><span class="status-todo">To Do</span></td>
+        </tr>
+        <tr>
+          <td><strong>Dashboard Metric Integration</strong></td>
+          <td><span class="badge badge-story">Story</span></td>
+          <td><code>MDP-97</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-DASH-01</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-98</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-DASH-02</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-99</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-DASH-03</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-100</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-DASH-04</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-101</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td><strong>Teacher CRUD Management</strong></td>
+          <td><span class="badge badge-story">Story</span></td>
+          <td><code>MDP-102</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-TEACH-01</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-103</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-TEACH-02</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-104</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-TEACH-03</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-105</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-TEACH-04</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-106</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-TEACH-05</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-107</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td><strong>Student CRUD &amp; Metadata Customization</strong></td>
+          <td><span class="badge badge-story">Story</span></td>
+          <td><code>MDP-108</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-STUD-01</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-109</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-STUD-02</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-110</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-STUD-03</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-111</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-STUD-04</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-112</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+        <tr>
+          <td>[Test Case] TC-STUD-05</td>
+          <td><span class="badge badge-test">Test Case</span></td>
+          <td><code>MDP-113</code></td>
+          <td><span class="status-done">Done</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="section-title">Test Case Specifications</div>
+    
+    <div class="tc-grid">
+      <!-- DASHBOARD TEST CASE -->
+      <div class="tc-card" id="tc-dash-01">
+        <div class="tc-header">
+          <div class="tc-title">TC-DASH-01 - Dashboard Student Metric</div>
+          <div class="tc-meta">
+            <span class="badge badge-test">MDP-98</span>
+            <span class="status-done">Done</span>
+          </div>
+        </div>
+        <div class="tc-body">
+          <div class="tc-field">
+            <div class="field-label">Preconditions</div>
+            <div class="field-value">System is loaded and database contains seeded students.</div>
+          </div>
+          <div class="tc-field">
+            <div class="field-label">Test Steps</div>
+            <div class="field-value">1. Open the homepage.
+2. Locate the "Total Students" metric card.
+3. Verify the displayed student count is correct.</div>
+          </div>
+          <div class="tc-field">
+            <div class="field-label">Expected Results</div>
+            <div class="field-value">The count displays correctly with non-zero values.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TEACHER TEST CASE -->
+      <div class="tc-card" id="tc-teach-01">
+        <div class="tc-header">
+          <div class="tc-title">TC-TEACH-01 - Add Teacher Profile</div>
+          <div class="tc-meta">
+            <span class="badge badge-test">MDP-103</span>
+            <span class="status-done">Done</span>
+          </div>
+        </div>
+        <div class="tc-body">
+          <div class="tc-field">
+            <div class="field-label">Preconditions</div>
+            <div class="field-value">Database service is running and user is on teachers page.</div>
+          </div>
+          <div class="tc-field">
+            <div class="field-label">Test Steps</div>
+            <div class="field-value">1. Click "Add teacher" button.
+2. Fill out name, email, and subject.
+3. Click Save.</div>
+          </div>
+          <div class="tc-field">
+            <div class="field-label">Expected Results</div>
+            <div class="field-value">The newly created teacher appears in the directory grid.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STUDENT TEST CASE -->
+      <div class="tc-card" id="tc-stud-01">
+        <div class="tc-header">
+          <div class="tc-title">TC-STUD-01 - Student Shift/Community Customization</div>
+          <div class="tc-meta">
+            <span class="badge badge-test">MDP-109</span>
+            <span class="status-done">Done</span>
+          </div>
+        </div>
+        <div class="tc-body">
+          <div class="tc-field">
+            <div class="field-label">Preconditions</div>
+            <div class="field-value">Database service is running and user is on students page.</div>
+          </div>
+          <div class="tc-field">
+            <div class="field-label">Test Steps</div>
+            <div class="field-value">1. Click "Add Student".
+2. Select community ("General") and select shift ("Morning").
+3. Fill in name and age details.
+4. Submit form.</div>
+          </div>
+          <div class="tc-field">
+            <div class="field-label">Expected Results</div>
+            <div class="field-value">Database registers student with specified community and shift.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
